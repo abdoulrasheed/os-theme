@@ -135,15 +135,6 @@ footer {
   column-gap: 6%;
   padding-top: 55px;
 }
-.location {
-  margin: 0 0 15px;
-  font-size: 10px;
-  color: var(--muted);
-}
-.local-time {
-  padding-left: 14px;
-  font-variant-numeric: tabular-nums;
-}
 .hero h1 {
   font-family: Bodoni, Georgia, serif;
   font-style: italic;
@@ -613,9 +604,6 @@ footer {
   .hero {
     grid-template-columns: 1fr;
     padding-top: 30px;
-  }
-  .location {
-    font-size: 9px;
   }
   .hero h1 {
     font-size: 34vw;

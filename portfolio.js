@@ -171,15 +171,3 @@
   if (matchMedia("(pointer: coarse)").matches)
     figure.querySelector(".portrait-hint").textContent = "Touch the portrait";
 })();
-
-const clock = document.querySelector(".local-time");
-function updateClock() {
-  clock.textContent = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "Europe/London",
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-  }).format(new Date());
-}
-updateClock();
-setInterval(updateClock, 60000);
